@@ -1,0 +1,14 @@
+{
+  "name": "acdc-sewing-machines",
+  "version": "1.0.0",
+  "description": "Web shop for old-style sewing machines with a 3D colour configurator (NL / DE / EN)",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "start": "node server/server.js",
+    "test": "node --test test/api.test.js"
+  }
+}
